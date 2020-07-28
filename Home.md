@@ -1,7 +1,6 @@
 ![](https://imgur.com/3ADh05A.png)
 
-
-# Welcome to RoseStacker's Documentation!
+&nbsp;
 
 ## What is RoseStacker?
 RoseStacker is a plugin that allows you to stack mobs, items, spawners, and blocks.  The purpose of the plugin is to add cool and new functionality to your server, and to alleviate common sources of server lag through minimizing the loaded entities and items in your worlds.
