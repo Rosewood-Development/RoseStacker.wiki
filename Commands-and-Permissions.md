@@ -1,0 +1,40 @@
+This page contains all of the commands and permissions for RoseStacker.
+
+&nbsp;
+
+| Command       | Description   | Permission Node |
+| -             | -             | -               |
+| /**rs**       | Shows the current plugin version and the plugin author. |  |
+| /**rs help**  | Displays a list of the plugin's commands. |  |
+| /**rs reload**| Reloads all of the plugin's files and applies any saved changes made to them. | **rosestacker.reload** |
+| /**rs give** \<block\|spawner\|entity> \<player> \<type> \<amount> | Gives the target player a bundled stack of a specified type. | **rosestacker.give** |
+| /**rs clearall** \<entity\|item> | Clears all of the stack type from the world. | **rosestacker.clearall** |
+| /**rs convert** \<stackPlugin> | Converts data from another stacking plugin into RoseStacker data. | **rosestacker.convert** |
+| /**rs stats** | Displays stats about the plugin. | **rosestacker.stats** |
+| /**rs querydata** \<world> | Gets saved stack data from the database in a world. | **rosestacker.querydata** |
+| /**rs purgedata** \<world> | Deletes stack data from the database in a world. | **rosestacker.purgedata** |
+|               | Allows players to pick up spawners with silk touch tools.  This permission is toggleable in the config.yml file. | **rosestacker.silktouch** |
+|               | Allows players to use spawn eggs on stacked spawners to convert them to a different type. | **rosestacker.spawnerconvert** |
+|               | Gives access to all RoseStacker permissions.  You shouldn't give this to normal players. | **rosestacker.\*** |
+
+&nbsp;
+
+## How do I use this?
+
+
+### Permission Usage
+To use these commands, you are required to have the permission nodes that are associated with them.  If you are /OP on your server, you are typically given all of the permissions for your plugins, so you don't have to assign them manually.
+
+If you are not someone to give OP status to all of your members (which is definitely something that most people avoid!), you will need a permissions plugin in order to assign these permissions to your members.  We suggest using [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) to set up permissions.  It has an extensive wiki that explains everything you need to know in order to set it up.
+
+### Command Usage
+Aliases for RoseStacker commands include `/rosestacker`, `/stacker`, and `/rs`.  You can use any of these to replace the `/rs` that appears before the command arguments that are listed above.
+
+For these commands, if you ever see text within `<`brackets`>`, you will need to include them in your command arguments.  Arguments are things that you need to include in the command to make them work in the way that you want.  You will ignore the brackets themselves, but will write what you want in place of the listed argument.
+
+The `/rs give` command is the most complicated command we have, so I'll give you an example of how it'd be typed: `/rs give Spawner YourUsername Sheep 5`
+
+That command with those arguments will put 5 sheep spawners into the specified player's (YourUsername) inventory.
+
+### Additional Help
+If something is confusing to use, please [visit our Discord server](https://discord.gg/MgUsTBK) for more help.  We can't offer support for any issues or setup for permissions plugins, but we can help you with any RoseStacker issues or questions you might have.
