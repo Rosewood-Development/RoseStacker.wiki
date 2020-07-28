@@ -1,7 +1,9 @@
 ## Introduction
 RoseStacker offers support for a large range of plugins in attempt to allow you to have the best experience while using it.  If you want us to add more plugin compatibility, join our Discord (linked in the sidebar) and suggest it to us!
 ## Server Compatibility
-RoseStacker is compatible with Minecraft versions of 1.13.2 or newer.  You can use the plugin with Spigot (or any forks of Spigot, such as Paper).
+RoseStacker is compatible with Minecraft server versions of 1.13.2 or newer.  You can use the plugin with Spigot (or any forks of Spigot, such as Paper).
+
+Note that this is NOT a mod for singleplayer.  This is a plugin for a Minecraft server.
 ## Plugin Compatibility
 RoseStacker is compatible with the following plugins:
 * Holographic Displays or Holograms
