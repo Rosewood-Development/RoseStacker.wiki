@@ -1,4 +1,5 @@
-This page contains all of the commands and permissions for RoseStacker.
+## Introduction
+This page contains all of the commands and permissions for RoseStacker.  Scroll past the table below if you want additional information on how to use these.
 
 &nbsp;
 
