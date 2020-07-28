@@ -20,23 +20,3 @@ The only plugin(s) you need in order to get full functionality from RoseStacker 
 ### Alternative Download & Installation
 In a more advanced method, you can compile the plugin yourself from the GitHub.
 RoseStacker uses Gradle to compile and build the plugin.  To use this method, run `./gradlew build` in the project's root directory to build the jar.  The plugin jar should be located in `./build/libs` when finished.
-
-&nbsp;
-## Compatibility
-### Server Compatibility
-RoseStacker is compatible with Minecraft versions of 1.13.2 or newer.  You can use the plugin with Spigot (or any forks of Spigot, such as Paper).
-### Plugin Compatibility
-We offer compatibility for many plugins.
-Currently, that list includes:
-* Holographic Displays or Holograms
-  * Allows for hologram usage over block stacks and spawner stacks.
-* ShopGUI+
-  * Support for spawners to be purchased in shops.
-* CoreProtect
-  * Support for logging the breaking and placing of block stacks and spawner stacks.
-* ClearLag
-  * Allows stacked entities and items to be cleared by ClearLag.
-* PlaceholderAPI
-  * Allows placeholders to be used in plugin messages.
-* WildStacker, UltimateStacker, EpicSpawners, and StackMob
-  * Safely convert data from these plugins and replace it into RoseStacker.
