@@ -76,7 +76,7 @@ global-entity-settings:
 
   # Should knockback be transferred to the next entity in the stack?
   # Default: true
-  kill-transfer-velocity: false
+  kill-transfer-velocity: true
 
   # Should items be dropped for all entities when an entire stack is killed at once?
   # Default: true
@@ -89,11 +89,11 @@ global-entity-settings:
   # Should entity attributes (custom max health, custom damage, etc.) be saved in the stack data?
   # Disabled by default, as it increases the database size to have this enabled
   # Default: false
-  save-attributes: true
+  save-attributes: false
 
   # Should newly stacked entities be put on the bottom of the stack?
   # Default: false
-  stack-to-bottom: true
+  stack-to-bottom: false
 
   # Do entities need to be able to see each other to be able to stack?
   # Setting this to true will prevent entities from stacking through walls
@@ -265,7 +265,7 @@ global-spawner-settings:
   # If you enable this, it is highly recommended to enable global-entity-settings.save-attributes
   # Enabling attribute saving will make sure all mob AIs get disabled properly
   # Default: false
-  disable-mob-ai: true
+  disable-mob-ai: false
 
   # Should spawners be protected from explosions?
   # Default: true
@@ -304,7 +304,7 @@ global-spawner-settings:
 
   # Should silk touch be required to pick up spawners?
   # Default: false
-  silk-touch-required: true
+  silk-touch-required: false
 
   # The chance that spawners will be picked up with a silk touch tool
   # Default: 100
@@ -312,7 +312,7 @@ global-spawner-settings:
 
   # Should silk touch of level II or higher be guaranteed to pick up the spawner?
   # Default: true
-  silk-touch-guarantee: false
+  silk-touch-guarantee: true
 
   # Should the permission rosestacker.silktouch be required
   # to be able to pick up spawners with silk touch?
@@ -446,7 +446,7 @@ misc-settings:
   # Should single mobs be removed with `/rs clearall`?
   # This will also affect the clearlag-clear-entities setting above
   # Default: false
-  clearall-remove-single: true
+  clearall-remove-single: false
 
 # Settings for if you want to use MySQL for data management
 mysql-settings:
@@ -483,5 +483,4 @@ mysql-settings:
 
 # That's everything! You reached the end of the configuration.
 # Enjoy the plugin!
-
 ```
