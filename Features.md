@@ -5,7 +5,10 @@ RoseStacker has a huge amount of features, and we're always accepting suggestion
 
 ## Our List of Features
 Here's a sneak peak into what you can do:
-* Spawner Stack Settings
+
+&nbsp;
+
+![Spawner Stack Settings](https://imgur.com/OwiuaFi.png)
   * Disable mob AI.
   * Spawner GUI that shows information like spawner stats, spawn conditions, and whether or not mobs are able to spawn.
   * Mob spawn multiplier customizable based on the amount of spawners in the stack.
@@ -21,7 +24,9 @@ Here's a sneak peak into what you can do:
   * Drop spawners directly into inventory when broken.
   * Silk touch permission requirement, level requirement, and drop chance.
 
-* Entity Stack Settings
+&nbsp;
+
+![Entity Stack Settings](https://imgur.com/LXzMuNd.png)
   * Merge all entities in a chunk.
   * Conditions to unstack entities.
   * Entire stack special death conditions.
@@ -35,13 +40,17 @@ Here's a sneak peak into what you can do:
   * Transfer knockback to the next entity in the stack upon entity death.
   * Stack mobs downwards, which is useful for mob grinders.
 
-* Block Stack Settings
+&nbsp;
+
+![Block Stack Settings](https://imgur.com/xJOBunH.png)
   * Block GUI to allow the mass placement or removal of blocks of a stack.
   * Explosion protection.
   * Configurable percentage or set amounts for stack loss to explosion damage.
   * Setting to retrieve entire stack if mined while sneaking.
 
-* Settings For All Stacks
+&nbsp;
+
+![Settings For All Stacks](https://imgur.com/W5GAe3f.png)
   * Choose the minimum and maximum stack sizes for each stack type.
   * Commands to give bundled stacks.
   * Merge radii for entities and items.
@@ -51,12 +60,16 @@ Here's a sneak peak into what you can do:
   * Disable nametags.
   * Hide nametags if there is only one of a type in a stack.
 
-* Dynamic Nametag Settings
+&nbsp;
+
+![Dynamic Nametag Settings](https://imgur.com/DDITln2.png)
   * Configurable range at which you can view nametags from stacks in the world.
   * Enable or disable dynamic view range for nametags.
   * Hide nametags if they aren't in line of sight of the player.
 
-* Other Features
+&nbsp;
+
+![Other Features](https://imgur.com/uYQ4QZC.png)
   * Fully functional reload command that will actually reload all of your files and changes.
   * Fully editable language files that allow for full plugin translation.
   * MySQL support.
