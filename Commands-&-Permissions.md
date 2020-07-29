@@ -33,7 +33,7 @@ Aliases for RoseStacker commands include `/rosestacker`, `/stacker`, and `/rs`. 
 
 For these commands, if you ever see text within `<`brackets`>`, you will need to include them in your command arguments.  Arguments are things that you need to include in the command to make them work in the way that you want.  You will ignore the brackets themselves, but will write what you want in place of the listed argument.
 
-The `/rs give` command is the most complicated command we have, so I'll give you an example of how it'd be typed: `/rs give Spawner YourUsername Sheep 5`
+The `/rs give` command is the most complicated command we have, so we'll give you an example of how it'd be typed: `/rs give Spawner YourUsername Sheep 5`
 
 That command with those arguments will put 5 sheep spawners into the specified player's (YourUsername) inventory.
 
