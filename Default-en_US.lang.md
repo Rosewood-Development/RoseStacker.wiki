@@ -1,0 +1,144 @@
+```
+# en_US translation by Esophose
+# Plugin Message Prefix
+prefix: '&7[<g:#8A2387:#E94057:#F27121>RoseStacker&7] '
+
+# Stack Display Tags
+entity-stack-display: '&c%amount%x &7%name%'
+entity-stack-display-custom-name: '%name% &7[&c%amount%x&7]'
+entity-stack-display-spawn-egg: '&c%amount%x &7%name% Spawn Egg'
+item-stack-display: '&c%amount%x &7%name%'
+item-stack-display-single: '&7%name%'
+block-stack-display: '&c%amount%x &7%name%'
+spawner-stack-display: '&c%amount%x &7%name%'
+
+# Base Command Message
+base-command-color: '&e'
+base-command-help: '&eUse &b/rs help &efor command information.'
+
+# Help Command
+command-help-description: '&8 - &d/rs help &7- Displays the help menu... You have arrived'
+command-help-title: '&eAvailable Commands:'
+
+# Reload Command
+command-reload-description: '&8 - &d/rs reload &7- Reloads the plugin'
+command-reload-reloaded: '&ePlugin data, configuration, and locale files were reloaded.'
+
+# Give Command
+command-give-description: '&8 - &d/rs give &7- Give pre-stacked items'
+command-give-usage: '&cUsage: &e/rs give <block|spawner|entity> <player> <type> <amount>'
+command-give-given: '&eGave &b%player% &e[%display%&e].'
+command-give-unstackable: '&cThe type that you specified is not stackable.'
+command-give-too-large: '&cThe amount that you specified exceeds the max stack size for that type.'
+
+# Clearall Command
+command-clearall-description: '&8 - &d/rs clearall &7- Clears all of a stack type'
+command-clearall-killed-entities: '&eCleared &b%amount% &eentities.'
+command-clearall-killed-items: '&eCleared &b%amount% &eitems.'
+
+# Stats Command
+command-stats-description: '&8 - &d/rs stats &7- Displays stats about the plugin'
+command-stats-header: '&aCurrent Plugin Stats:'
+command-stats-threads: '&eActive stacking threads: &b%amount%'
+command-stats-stacked-entities: '&eLoaded entity stacks: &b%amount%'
+command-stats-stacked-items: '&eLoaded item stacks: &b%amount%'
+command-stats-stacked-blocks: '&eLoaded block stacks: &b%amount%'
+command-stats-stacked-spawners: '&eLoaded spawner stacks: &b%amount%'
+
+# Convert Command
+command-convert-description: '&8 - &d/rs convert &7- Converts data from another stacking plugin'
+command-convert-converted: '&eConverted data from &b%plugin% &eto RoseStacker. The converted plugin has been disabled. Make sure to remove the converted plugin from your plugins folder.'
+command-convert-failed: '&cFailed to convert &b%plugin%&c, plugin is not enabled.'
+command-convert-aborted: '&cAborted attempting to convert &b%plugin%&c. You have already converted from another stacking plugin.'
+
+# Purge Data Command
+command-purgedata-description: '&8 - &d/rs purgedata [world] &7- Deletes stack data from a world'
+command-purgedata-none: '&eNo stack data was found with the given world name.'
+command-purgedata-purged: '&ePurged &b%amount% &estack data entries from the database.'
+
+# Query Data Command
+command-querydata-description: '&8 - &d/rs querydata [world] &7- Gets saved stack data info'
+command-querydata-none: '&eNo data was found with the given world name.'
+command-querydata-header: '&aQueried Data Results:'
+command-querydata-entity: '&eSaved entity stacks: &b%amount%'
+command-querydata-item: '&eSaved item stacks: &b%amount%'
+command-querydata-block: '&eSaved block stacks: &b%amount%'
+command-querydata-spawner: '&eSaved spawner stacks: &b%amount%'
+
+# Stacked Block GUI
+gui-stacked-block-title: Editing %name% Stack
+gui-stacked-block-page-back:
+  - '&ePrevious Page (%previousPage%/%maxPage%)'
+gui-stacked-block-page-forward:
+  - '&eNext Page (%nextPage%/%maxPage%)'
+gui-stacked-block-destroy:
+  - '&cDestroy Stack'
+  - '&eDestroys the stack and drops the items'
+gui-stacked-block-destroy-title: Destroy Block Stack?
+gui-stacked-block-destroy-confirm:
+  - '&aConfirm'
+  - '&eYes, destroy the stack'
+gui-stacked-block-destroy-cancel:
+  - '&cCancel'
+  - '&eNo, go back to previous screen'
+
+# Stacked Spawner GUI
+gui-stacked-spawner-title: Viewing %name%
+gui-stacked-spawner-stats: '&6Spawner Stats'
+gui-stacked-spawner-any: ANY
+gui-stacked-spawner-light: LIGHT
+gui-stacked-spawner-dark: DARK
+gui-stacked-spawner-true: '&atrue'
+gui-stacked-spawner-false: '&cfalse'
+gui-stacked-spawner-min-spawn-delay: '&eMin Spawn Delay: &b%delay%'
+gui-stacked-spawner-max-spawn-delay: '&eMax Spawn Delay: &b%delay%'
+gui-stacked-spawner-disabled-mob-ai: '&eDisabled Mob AI: &b%disabled%'
+gui-stacked-spawner-max-nearby-entities: '&eMax Nearby Entities: &b%max%'
+gui-stacked-spawner-player-activation-range: '&ePlayer Activation Range: &b%range%'
+gui-stacked-spawner-spawn-range: '&eSpawn Range: &b%range%'
+gui-stacked-spawner-min-spawn-amount: '&eMin Spawn Amount: &b%amount%'
+gui-stacked-spawner-max-spawn-amount: '&eMax Spawn Amount: &b%amount%'
+gui-stacked-spawner-spawn-amount: '&eSpawn Amount: &b%amount%'
+gui-stacked-spawner-spawn-conditions: '&6Spawn Conditions'
+gui-stacked-spawner-valid-biomes-single: '&eValid Biome: &b%biome%'
+gui-stacked-spawner-valid-biomes-list: '&eValid Biomes:'
+gui-stacked-spawner-valid-biomes-list-item: '&7 - &b%biome%'
+gui-stacked-spawner-valid-spawn-blocks-single: '&eValid Spawn Block: &b%block%'
+gui-stacked-spawner-valid-spawn-blocks-list: '&eValid Spawn Blocks:'
+gui-stacked-spawner-valid-spawn-blocks-list-item: '&7 - &b%block%'
+gui-stacked-spawner-valid-light-level: '&eValid Light Level: &b%level%'
+gui-stacked-spawner-time-until-next-spawn: '&eTime until next spawn: &b%time% ticks'
+gui-stacked-spawner-valid-spawn-conditions: '&6Valid Spawn Conditions'
+gui-stacked-spawner-invalid-spawn-conditions: '&6Invalid Spawn Conditions'
+gui-stacked-spawner-entities-can-spawn: '&aEntities are able to spawn'
+gui-stacked-spawner-conditions-preventing-spawns: '&eConditions preventing spawns:'
+gui-stacked-spawner-condition-nearby-entities: '&7 - &cToo many nearby entities'
+gui-stacked-spawner-condition-biome: '&7 - &cIncorrect biome'
+gui-stacked-spawner-condition-spawn-blocks: '&7 - &cMissing valid spawn blocks'
+gui-stacked-spawner-condition-light-level: '&7 - &cIncorrect light level'
+
+# ACF-Core Messages
+acf-core-permission-denied: '&cYou don''t have permission for that!'
+acf-core-permission-denied-parameter: '&cYou don''t have permission for that!'
+acf-core-error-generic-logged: '&cAn error occurred. Please report to the plugin author.'
+acf-core-error-performing-command: '&cAn error occurred executing the command.'
+acf-core-unknown-command: '&cUnknown command. Use &b/rs&c for commands.'
+acf-core-invalid-syntax: '&cUsage: &e{command}&7 {syntax}'
+acf-core-error-prefix: '&cError: {message}'
+acf-core-info-message: '&e{message}'
+acf-core-please-specify-one-of: '&cError: An invalid argument was given.'
+acf-core-must-be-a-number: '&cError: &b{num}&c must be a number.'
+acf-core-must-be-min-length: '&cError: Must be at least &b{min}&c characters long.'
+acf-core-must-be-max-length: '&cError: Must be at most &b{max}&c characters long.'
+acf-core-please-specify-at-most: '&cError: Please specify a value of at most &b{max}&c.'
+acf-core-please-specify-at-least: '&cError: Please specify a value of at least &b{min}&c.'
+acf-core-not-allowed-on-console: '&cOnly players may execute this command.'
+acf-core-could-not-find-player: '&cError: Could not find a player by the name: &b{search}'
+acf-core-no-command-matched-search: '&cError: No command matched &b{search}&c.'
+
+# ACF-Minecraft Messages
+acf-minecraft-no-player-found-server: '&cError: Could not find a player by the name: &b{search}'
+
+# Convert Lock Messages
+convert-lock-conflictions: '&cThere are plugins on your server that are known to conflict with RoseStacker. In order to prevent conflictions and/or data loss, RoseStacker has disabled one or more stack types. A file has been created at plugins/RoseStacker/convert-lock.yml where you can configure the disabled stack types. That file will also allow you to acknowledge that you have read this warning and let you to disable this message.'
+```
