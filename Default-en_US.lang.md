@@ -1,4 +1,4 @@
-```
+```yaml
 # en_US translation by Esophose
 # Plugin Message Prefix
 prefix: '&7[<g:#8A2387:#E94057:#F27121>RoseStacker&7] '
@@ -33,17 +33,18 @@ command-give-too-large: '&cThe amount that you specified exceeds the max stack s
 
 # Clearall Command
 command-clearall-description: '&8 - &d/rs clearall &7- Clears all of a stack type'
-command-clearall-killed-entities: '&eCleared &b%amount% &eentities.'
-command-clearall-killed-items: '&eCleared &b%amount% &eitems.'
+command-clearall-killed-entities: '&eCleared &b%amount% &eentity stacks.'
+command-clearall-killed-items: '&eCleared &b%amount% &eitem stacks.'
+command-clearall-killed-all: '&eCleared &b%entityAmount% &eentity stacks and &b%itemAmount% &eitem stacks.'
 
 # Stats Command
 command-stats-description: '&8 - &d/rs stats &7- Displays stats about the plugin'
 command-stats-header: '&aCurrent Plugin Stats:'
-command-stats-threads: '&eActive stacking threads: &b%amount%'
-command-stats-stacked-entities: '&eLoaded entity stacks: &b%amount%'
-command-stats-stacked-items: '&eLoaded item stacks: &b%amount%'
-command-stats-stacked-blocks: '&eLoaded block stacks: &b%amount%'
-command-stats-stacked-spawners: '&eLoaded spawner stacks: &b%amount%'
+command-stats-threads: '&b%amount% &eactive stacking threads.'
+command-stats-stacked-entities: '&b%stackAmount% &eloaded entity stacks, totaling &b%total% &eentities.'
+command-stats-stacked-items: '&b%stackAmount% &eloaded item stacks, totaling &b%total% &eitems.'
+command-stats-stacked-blocks: '&b%stackAmount% &eloaded block stacks, totaling &b%total% &eblocks.'
+command-stats-stacked-spawners: '&b%stackAmount% &eloaded spawner stacks, totaling &b%total% &espawners.'
 
 # Convert Command
 command-convert-description: '&8 - &d/rs convert &7- Converts data from another stacking plugin'
@@ -85,11 +86,6 @@ gui-stacked-block-destroy-cancel:
 # Stacked Spawner GUI
 gui-stacked-spawner-title: Viewing %name%
 gui-stacked-spawner-stats: '&6Spawner Stats'
-gui-stacked-spawner-any: ANY
-gui-stacked-spawner-light: LIGHT
-gui-stacked-spawner-dark: DARK
-gui-stacked-spawner-true: '&atrue'
-gui-stacked-spawner-false: '&cfalse'
 gui-stacked-spawner-min-spawn-delay: '&eMin Spawn Delay: &b%delay%'
 gui-stacked-spawner-max-spawn-delay: '&eMax Spawn Delay: &b%delay%'
 gui-stacked-spawner-disabled-mob-ai: '&eDisabled Mob AI: &b%disabled%'
@@ -100,22 +96,49 @@ gui-stacked-spawner-min-spawn-amount: '&eMin Spawn Amount: &b%amount%'
 gui-stacked-spawner-max-spawn-amount: '&eMax Spawn Amount: &b%amount%'
 gui-stacked-spawner-spawn-amount: '&eSpawn Amount: &b%amount%'
 gui-stacked-spawner-spawn-conditions: '&6Spawn Conditions'
-gui-stacked-spawner-valid-biomes-single: '&eValid Biome: &b%biome%'
-gui-stacked-spawner-valid-biomes-list: '&eValid Biomes:'
-gui-stacked-spawner-valid-biomes-list-item: '&7 - &b%biome%'
-gui-stacked-spawner-valid-spawn-blocks-single: '&eValid Spawn Block: &b%block%'
-gui-stacked-spawner-valid-spawn-blocks-list: '&eValid Spawn Blocks:'
-gui-stacked-spawner-valid-spawn-blocks-list-item: '&7 - &b%block%'
-gui-stacked-spawner-valid-light-level: '&eValid Light Level: &b%level%'
 gui-stacked-spawner-time-until-next-spawn: '&eTime until next spawn: &b%time% ticks'
 gui-stacked-spawner-valid-spawn-conditions: '&6Valid Spawn Conditions'
 gui-stacked-spawner-invalid-spawn-conditions: '&6Invalid Spawn Conditions'
 gui-stacked-spawner-entities-can-spawn: '&aEntities are able to spawn'
 gui-stacked-spawner-conditions-preventing-spawns: '&eConditions preventing spawns:'
-gui-stacked-spawner-condition-nearby-entities: '&7 - &cToo many nearby entities'
-gui-stacked-spawner-condition-biome: '&7 - &cIncorrect biome'
-gui-stacked-spawner-condition-spawn-blocks: '&7 - &cMissing valid spawn blocks'
-gui-stacked-spawner-condition-light-level: '&7 - &cIncorrect light level'
+
+# Spawn Condition Messages
+spawner-condition-invalid: '&7 - &c%message%'
+spawner-condition-info: '&e%condition%'
+spawner-condition-single: '&e%condition%: &b%value%'
+spawner-condition-list: '&e%condition%:'
+spawner-condition-list-item: '&7 - &b%message%'
+spawner-condition-above-sea-level-info: Above Sea Level
+spawner-condition-above-sea-level-invalid: No spawn area above sea level
+spawner-condition-above-y-axis-info: Above Y-Axis
+spawner-condition-above-y-axis-invalid: No spawn area above required Y-Axis
+spawner-condition-air-info: Open Air
+spawner-condition-air-invalid: No large enough air spaces available
+spawner-condition-below-sea-level-info: Below Sea Level
+spawner-condition-below-sea-level-invalid: No spawn area below sea level
+spawner-condition-below-y-axis-info: Below Y-Axis
+spawner-condition-below-y-axis-invalid: No spawn area below required Y-Axis
+spawner-condition-biome-info: Biome
+spawner-condition-biome-invalid: Incorrect biome
+spawner-condition-block-info: Spawn Block
+spawner-condition-block-invalid: No valid spawn blocks
+spawner-condition-block-exception-info: Spawn Block Exception
+spawner-condition-block-exception-invalid: Excluded spawn blocks
+spawner-condition-darkness-info: Low Light Level
+spawner-condition-darkness-invalid: Area is too bright
+spawner-condition-fluid-info: Requires Fluid
+spawner-condition-fluid-invalid: No nearby fluid
+spawner-condition-lightness-info: High Light Level
+spawner-condition-lightness-invalid: Area is too dark
+spawner-condition-max-nearby-entities-info: Max Nearby Entities
+spawner-condition-max-nearby-entities-invalid: Too many nearby entities
+spawner-condition-no-skylight-access-info: No Skylight Access
+spawner-condition-no-skylight-access-invalid: No spawn blocks without skylight access
+spawner-condition-on-ground-info: On Ground
+spawner-condition-on-ground-invalid: No solid ground nearby
+spawner-condition-skylight-access-info: Skylight Access
+spawner-condition-skylight-access-invalid: No spawn blocks with skylight access
+spawner-condition-none-invalid: Exceeded maximum spawn attempts
 
 # ACF-Core Messages
 acf-core-permission-denied: '&cYou don''t have permission for that!'
@@ -123,7 +146,7 @@ acf-core-permission-denied-parameter: '&cYou don''t have permission for that!'
 acf-core-error-generic-logged: '&cAn error occurred. Please report to the plugin author.'
 acf-core-error-performing-command: '&cAn error occurred executing the command.'
 acf-core-unknown-command: '&cUnknown command. Use &b/rs&c for commands.'
-acf-core-invalid-syntax: '&cUsage: &e{command}&7 {syntax}'
+acf-core-invalid-syntax: '&cUsage: &e{command}&e {syntax}'
 acf-core-error-prefix: '&cError: {message}'
 acf-core-info-message: '&e{message}'
 acf-core-please-specify-one-of: '&cError: An invalid argument was given.'
