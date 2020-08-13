@@ -333,6 +333,16 @@ PHANTOM:
   kill-entire-stack-on-death: default
   merge-radius: -1
   dont-stack-if-different-size: false
+PIGLIN_BRUTE:
+  enabled: true
+  display-name: Piglin Brute
+  min-stack-size: -1
+  max-stack-size: -1
+  kill-entire-stack-on-death: default
+  merge-radius: -1
+  dont-stack-if-converting: false
+  dont-stack-if-different-age: false
+  dont-stack-if-immune-to-zombification: false
 PIGLIN:
   enabled: true
   display-name: Piglin
