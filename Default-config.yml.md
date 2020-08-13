@@ -267,6 +267,10 @@ global-spawner-settings:
   # Default: false
   disable-mob-ai: false
 
+  # How many random blocks should we check to spawn a mob before giving up?
+  # Default: 50
+  max-failed-spawn-attempts: 50
+
   # Should spawners be protected from explosions?
   # Default: true
   explosion-protection: true
@@ -337,6 +341,7 @@ global-spawner-settings:
 
   # If more than this number of entities are near the spawner, it will not spawn anything
   # This only counts the individual mobs, and not the stack size
+  # Can be overridden for each spawner type using the max-nearby-entities:# spawn requirement
   # Default: 6
   spawn-max-nearby-entities: 6
 
