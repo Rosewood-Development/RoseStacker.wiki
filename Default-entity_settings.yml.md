@@ -428,6 +428,8 @@ SHEEP:
   dont-stack-if-baby: false
   dont-stack-if-breeding: false
   dont-stack-if-sheared: false
+  shear-all-sheep-in-stack: true
+  percentage-of-wool-to-regrow-per-grass-eaten: 25
 SHULKER:
   enabled: true
   display-name: Shulker
