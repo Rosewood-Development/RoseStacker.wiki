@@ -1,4 +1,24 @@
 ```yaml
+# Available Spawn Requirements:
+# 
+# above-sea-level - Spawn area must be above sea level
+# above-y-axis - Spawn area must be above the given y-axis. Example: `above-y-axis:30`
+# air - Spawn area must have air blocks available
+# below-sea-level - Spawn area must be below the world sea level
+# below-y-axis - Spawn area must be below the given y-axis. Example: `below-y-axis:30`
+# biome - Spawn area must be in one of the given biomes. Example: `biome:plains,desert`
+# block - Spawn area must be on one of the given blocks. Example: `block:grass_block,sand`
+# block-exception - Spawn area must not be on one of the given blocks. Example: `block-exeption:bedrock,barrier`
+# darkness - Spawn area must be below light level 8
+# fluid - Spawn area must be inside a fluid. Valid values are `water` and `lava`. Example: `fluid:water`
+# lightness - Spawn area must be above light level 8
+# max-nearby-entities - Spawn area must have below a certain number of entities. Example: `max-nearby-entities:6`
+# no-skylight-access - Spawn area must have no skylight access
+# on-ground - Spawn area must have a ground block to spawn on
+# skylight-access - Spawn area must have skylight access
+# 
+# Valid Blocks: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+# Valid Biomes: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html
 BAT:
   enabled: true
   display-name: Bat Spawner
@@ -7,13 +27,11 @@ BAT:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - below-sea-level
+    - darkness
 BEE:
   enabled: true
   display-name: Bee Spawner
@@ -22,13 +40,9 @@ BEE:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements: []
 BLAZE:
   enabled: true
   display-name: Blaze Spawner
@@ -37,13 +51,10 @@ BLAZE:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 CAT:
   enabled: true
   display-name: Cat Spawner
@@ -52,13 +63,11 @@ CAT:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - block:grass_block
+    - lightness
 CAVE_SPIDER:
   enabled: true
   display-name: Cave Spider Spawner
@@ -67,13 +76,10 @@ CAVE_SPIDER:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 CHICKEN:
   enabled: true
   display-name: Chicken Spawner
@@ -82,13 +88,11 @@ CHICKEN:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - block:grass_block
+    - lightness
 COD:
   enabled: true
   display-name: Cod Spawner
@@ -97,13 +101,10 @@ COD:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - WATER
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - fluid:water
 COW:
   enabled: true
   display-name: Cow Spawner
@@ -112,13 +113,11 @@ COW:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - block:grass_block
+    - lightness
 CREEPER:
   enabled: true
   display-name: Creeper Spawner
@@ -127,13 +126,10 @@ CREEPER:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 DOLPHIN:
   enabled: true
   display-name: Dolphin Spawner
@@ -142,13 +138,13 @@ DOLPHIN:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - WATER
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - above-y-axis:45
+    - below-sea-level
+    - biome:ocean,deep_ocean
+    - fluid:water
 DONKEY:
   enabled: true
   display-name: Donkey Spawner
@@ -157,13 +153,11 @@ DONKEY:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - block:grass_block
+    - lightness
 DROWNED:
   enabled: true
   display-name: Drowned Spawner
@@ -172,13 +166,11 @@ DROWNED:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
+    - below-sea-level
 ELDER_GUARDIAN:
   enabled: true
   display-name: Elder Guardian Spawner
@@ -187,13 +179,10 @@ ELDER_GUARDIAN:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - WATER
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - fluid:water
 ENDERMAN:
   enabled: true
   display-name: Enderman Spawner
@@ -202,13 +191,10 @@ ENDERMAN:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 ENDERMITE:
   enabled: true
   display-name: Endermite Spawner
@@ -217,13 +203,10 @@ ENDERMITE:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 ENDER_DRAGON:
   enabled: true
   display-name: Ender Dragon Spawner
@@ -232,13 +215,9 @@ ENDER_DRAGON:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements: []
 EVOKER:
   enabled: true
   display-name: Evoker Spawner
@@ -247,13 +226,10 @@ EVOKER:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 FOX:
   enabled: true
   display-name: Fox Spawner
@@ -262,13 +238,11 @@ FOX:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - block:grass_block
+    - lightness
 GHAST:
   enabled: true
   display-name: Ghast Spawner
@@ -277,13 +251,9 @@ GHAST:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements: []
 GIANT:
   enabled: true
   display-name: Giant Spawner
@@ -292,13 +262,10 @@ GIANT:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 GUARDIAN:
   enabled: true
   display-name: Guardian Spawner
@@ -307,13 +274,10 @@ GUARDIAN:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - WATER
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - fluid:water
 HOGLIN:
   enabled: true
   display-name: Hoglin Spawner
@@ -322,13 +286,11 @@ HOGLIN:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - darkness
+    - block-exception:nether_wart_block
 HORSE:
   enabled: true
   display-name: Horse Spawner
@@ -337,13 +299,11 @@ HORSE:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - block:grass_block
+    - lightness
 HUSK:
   enabled: true
   display-name: Husk Spawner
@@ -352,13 +312,10 @@ HUSK:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 ILLUSIONER:
   enabled: true
   display-name: Illusioner Spawner
@@ -367,13 +324,10 @@ ILLUSIONER:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 IRON_GOLEM:
   enabled: true
   display-name: Iron Golem Spawner
@@ -382,13 +336,10 @@ IRON_GOLEM:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - on-ground
 LLAMA:
   enabled: true
   display-name: Llama Spawner
@@ -397,13 +348,11 @@ LLAMA:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - block:grass_block
+    - lightness
 MAGMA_CUBE:
   enabled: true
   display-name: Magma Cube Spawner
@@ -412,13 +361,9 @@ MAGMA_CUBE:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements: []
 MULE:
   enabled: true
   display-name: Mule Spawner
@@ -427,13 +372,11 @@ MULE:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - block:grass_block
+    - lightness
 MUSHROOM_COW:
   enabled: true
   display-name: Mushroom Cow Spawner
@@ -442,13 +385,11 @@ MUSHROOM_COW:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - MYCELIUM
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - block:mycelium
+    - lightness
 OCELOT:
   enabled: true
   display-name: Ocelot Spawner
@@ -457,19 +398,11 @@ OCELOT:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-    - ACACIA_LEAVES
-    - BIRCH_LEAVES
-    - DARK_OAK_LEAVES
-    - JUNGLE_LEAVES
-    - OAK_LEAVES
-    - SPRUCE_LEAVES
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - block:grass_block,acacia_leaves,birch_leaves,dark_oak_leaves,jungle_leaves,oak_leaves,spruce_leaves
+    - lightness
 PANDA:
   enabled: true
   display-name: Panda Spawner
@@ -478,13 +411,11 @@ PANDA:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - block:grass_block
+    - lightness
 PARROT:
   enabled: true
   display-name: Parrot Spawner
@@ -493,13 +424,11 @@ PARROT:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - block:grass_block,acacia_leaves,birch_leaves,dark_oak_leaves,jungle_leaves,oak_leaves,spruce_leaves
+    - lightness
 PHANTOM:
   enabled: true
   display-name: Phantom Spawner
@@ -508,13 +437,10 @@ PHANTOM:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - darkness
 PIG:
   enabled: true
   display-name: Pig Spawner
@@ -523,13 +449,11 @@ PIG:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - block:grass_block
+    - lightness
 PIGLIN:
   enabled: true
   display-name: Piglin Spawner
@@ -538,13 +462,11 @@ PIGLIN:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
+    - block-exception:nether_wart_block
 PILLAGER:
   enabled: true
   display-name: Pillager Spawner
@@ -553,13 +475,10 @@ PILLAGER:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 POLAR_BEAR:
   enabled: true
   display-name: Polar Bear Spawner
@@ -568,13 +487,11 @@ POLAR_BEAR:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - block:grass_block,ice,packed_ice,blue_ice
+    - lightness
 PUFFERFISH:
   enabled: true
   display-name: Pufferfish Spawner
@@ -583,13 +500,10 @@ PUFFERFISH:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - WATER
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - fluid:water
 RABBIT:
   enabled: true
   display-name: Rabbit Spawner
@@ -598,13 +512,11 @@ RABBIT:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - block:grass_block,snow,sand
+    - lightness
 RAVAGER:
   enabled: true
   display-name: Ravager Spawner
@@ -613,13 +525,10 @@ RAVAGER:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 SALMON:
   enabled: true
   display-name: Salmon Spawner
@@ -628,13 +537,10 @@ SALMON:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - WATER
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - fluid:water
 SHEEP:
   enabled: true
   display-name: Sheep Spawner
@@ -643,13 +549,11 @@ SHEEP:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - block:grass_block
+    - lightness
 SHULKER:
   enabled: true
   display-name: Shulker Spawner
@@ -658,13 +562,10 @@ SHULKER:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - darkness
 SILVERFISH:
   enabled: true
   display-name: Silverfish Spawner
@@ -673,13 +574,10 @@ SILVERFISH:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 SKELETON:
   enabled: true
   display-name: Skeleton Spawner
@@ -688,13 +586,10 @@ SKELETON:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 SKELETON_HORSE:
   enabled: true
   display-name: Skeleton Horse Spawner
@@ -703,13 +598,11 @@ SKELETON_HORSE:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - block:grass_block
+    - lightness
 SLIME:
   enabled: true
   display-name: Slime Spawner
@@ -718,13 +611,11 @@ SLIME:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - below-y-axis:40
+    - lightness
 SNOWMAN:
   enabled: true
   display-name: Snowman Spawner
@@ -733,13 +624,10 @@ SNOWMAN:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - on-ground
 SPIDER:
   enabled: true
   display-name: Spider Spawner
@@ -748,13 +636,10 @@ SPIDER:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 SQUID:
   enabled: true
   display-name: Squid Spawner
@@ -763,13 +648,12 @@ SQUID:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - WATER
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - fluid:water
+    - below-sea-level
+    - above-y-axis:45
 STRAY:
   enabled: true
   display-name: Stray Spawner
@@ -778,13 +662,10 @@ STRAY:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 STRIDER:
   enabled: true
   display-name: Strider Spawner
@@ -793,13 +674,10 @@ STRIDER:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - darkness
 TRADER_LLAMA:
   enabled: true
   display-name: Trader Llama Spawner
@@ -808,13 +686,11 @@ TRADER_LLAMA:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - GRASS_BLOCK
-  spawn-biomes: []
-  required-light-level: LIGHT
+  spawn-requirements:
+    - block:grass_block
+    - lightness
 TROPICAL_FISH:
   enabled: true
   display-name: Tropical Fish Spawner
@@ -823,13 +699,10 @@ TROPICAL_FISH:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - WATER
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - fluid:water
 TURTLE:
   enabled: true
   display-name: Turtle Spawner
@@ -838,13 +711,12 @@ TURTLE:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - above-sea-level
+    - block:sand,red_sand
+    - lightness
 VEX:
   enabled: true
   display-name: Vex Spawner
@@ -853,13 +725,10 @@ VEX:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 VILLAGER:
   enabled: true
   display-name: Villager Spawner
@@ -868,13 +737,10 @@ VILLAGER:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - on-ground
 VINDICATOR:
   enabled: true
   display-name: Vindicator Spawner
@@ -883,13 +749,10 @@ VINDICATOR:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 WANDERING_TRADER:
   enabled: true
   display-name: Wandering Trader Spawner
@@ -898,13 +761,10 @@ WANDERING_TRADER:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - on-ground
 WITCH:
   enabled: true
   display-name: Witch Spawner
@@ -913,13 +773,10 @@ WITCH:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 WITHER:
   enabled: true
   display-name: Wither Spawner
@@ -928,13 +785,10 @@ WITHER:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 WITHER_SKELETON:
   enabled: true
   display-name: Wither Skeleton Spawner
@@ -943,13 +797,10 @@ WITHER_SKELETON:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 WOLF:
   enabled: true
   display-name: Wolf Spawner
@@ -958,13 +809,11 @@ WOLF:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: ANY
+  spawn-requirements:
+    - block:grass_block
+    - lightness
 ZOGLIN:
   enabled: true
   display-name: Zoglin Spawner
@@ -973,13 +822,11 @@ ZOGLIN:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
+    - block-exception:nether_wart_block
 ZOMBIE:
   enabled: true
   display-name: Zombie Spawner
@@ -988,13 +835,10 @@ ZOMBIE:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 ZOMBIE_HORSE:
   enabled: true
   display-name: Zombie Horse Spawner
@@ -1003,13 +847,11 @@ ZOMBIE_HORSE:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - block:grass_block
+    - lightness
 ZOMBIE_VILLAGER:
   enabled: true
   display-name: Zombie Villager Spawner
@@ -1018,13 +860,10 @@ ZOMBIE_VILLAGER:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
 ZOMBIFIED_PIGLIN:
   enabled: true
   display-name: Zombified Piglin Spawner
@@ -1033,11 +872,9 @@ ZOMBIFIED_PIGLIN:
   spawn-count-stack-size-multiplier: -1
   spawn-delay-minimum: -1
   spawn-delay-maximum: -1
-  max-nearby-entities: -1
   player-activation-range: -1
   spawn-range: -1
-  spawn-blocks:
-    - AIR
-  spawn-biomes: []
-  required-light-level: DARK
+  spawn-requirements:
+    - darkness
+    - block-exception:nether_wart_block
 ```
