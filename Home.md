@@ -12,7 +12,7 @@ If you need any help with our plugins, including any questions to ask, any bugs 
 &nbsp;
 ## Download & Installation
 ### How to Install
-To install the plugin, visit our Spigot page and hit the big download button.  This will download a jar file.  Make sure your server is turned off first, and then put that jar file into your server's `/plugins` folder.  After it's in the folder, go ahead and start up your server.  After your server is finished starting up, you should be able to find a RoseStacker folder in the `/plugins/RoseStacker` directory, which contains all of the configuration files and data files for RoseStacker.
+To install the plugin, [visit our Spigot page](https://www.spigotmc.org/resources/rosestacker.82729/) and hit the big download button.  This will download a jar file.  Make sure your server is turned off first, and then put that jar file into your server's `/plugins` folder.  After it's in the folder, go ahead and start up your server.  After your server is finished starting up, you should be able to find a RoseStacker folder in the `/plugins/RoseStacker` directory, which contains all of the configuration files and data files for RoseStacker.
 ### Dependencies
 The only plugin(s) you need in order to get full functionality from RoseStacker is either (your choice!) [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) or [Holograms](https://www.spigotmc.org/resources/holograms.4924/).  You will need one of them installed if you want to see holograms above block stacks and spawner stacks.  Though RoseStacker is still functional without one of these plugins installed, we suggest that you do indeed use one, as the feature that they enable is pretty useful in using RoseStacker efficiently.
 
