@@ -1,6 +1,5 @@
-## Documentation
-**[Home](https://github.com/Rosewood-Development/RoseStacker/wiki)**
 ## General
+* **[Home](https://github.com/Rosewood-Development/RoseStacker/wiki)**
 * **[Installation](https://github.com/Rosewood-Development/RoseStacker/wiki#download--installation)**
   * [Dependencies](https://github.com/Rosewood-Development/RoseStacker/wiki#dependencies)
 * **[Commands & Permissions](https://github.com/Rosewood-Development/RoseStacker/wiki/Commands-&-Permissions)**
