@@ -14,6 +14,7 @@ This page contains all of the commands and permissions for RoseStacker.  Scroll 
 | /**rs stats** | Displays stats about the plugin. | **rosestacker.stats** |
 | /**rs querydata** \<world> | Gets saved stack data from the database in a world. | **rosestacker.querydata** |
 | /**rs purgedata** \<world> | Deletes stack data from the database in a world. | **rosestacker.purgedata** |
+| /**rs translate** \<language> \<spawnerNameOrder> | Changes the set names for stacks in all of the settings files.  Spawner stacks cannot be properly translated due to word orders of languages, so follow the in-game prompt to re-run the command and correctly format the spawner stack names. | **rosestacker.translate** |
 |               | Allows players to pick up spawners with silk touch tools.  This permission is toggleable in the config.yml file. | **rosestacker.silktouch** |
 |               | Allows players to use spawn eggs on stacked spawners to convert them to a different type. | **rosestacker.spawnerconvert** |
 |               | Gives access to all RoseStacker permissions.  You shouldn't give this to normal players. | **rosestacker.\*** |
