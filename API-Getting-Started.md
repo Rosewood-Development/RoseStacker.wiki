@@ -1,8 +1,8 @@
 ## Introduction
-PlayerParticles contains an API for manipulating a player's particles. This API is still in its early stages, if you have any suggestions or find any problems, please create an [issue](https://github.com/Esophose/PlayerParticles/issues/new). 
+RoseStacker contains an API for looking up and modifying stacks in the world. This API is still in its early stages, if you have any suggestions or find any problems, please create an [issue](https://github.com/Rosewood-Development/RoseStacker/issues/new). 
 
 ## Setup
-I recommend that you use either Gradle or Maven to include the dependency for PlayerParticles in your project. Do not shade the entire plugin into your jar, it should only be added as an implementation. An alternative to using a dependency manager is to download the jar and reference it within your IDE manually.
+I recommend that you use either Gradle or Maven to include the dependency for RoseStacker in your project. Do not shade the entire plugin into your jar, it should only be added as an implementation. An alternative to using a dependency manager is to download the jar and reference it within your IDE manually.
 
 Replace `$VERSION$` with the version of the plugin you are using. Versions 1.1.0 and newer are available.
 
