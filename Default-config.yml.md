@@ -18,8 +18,12 @@ disabled-worlds:
 # Higher values mean longer times between checks, but also less lag
 # If you are having issues with TPS, increase this value
 # Values are in ticks, do not set lower than 1
+# Default: 20
+stack-frequency: 20
+
+# How often should we update stacked entity nametags?
 # Default: 10
-stack-frequency: 10
+nametag-update-frequency: 10
 
 # Global entity settings
 # Changed values in entity_settings.yml will override these values
@@ -271,6 +275,10 @@ global-spawner-settings:
   # Default: 50
   max-failed-spawn-attempts: 50
 
+  # Should spawners turn off when powered by redstone?
+  # Default: false
+  deactivate-when-powered: false
+
   # Should spawners be protected from explosions?
   # Default: true
   explosion-protection: true
@@ -322,6 +330,15 @@ global-spawner-settings:
   # to be able to pick up spawners with silk touch?
   # Default: false
   silk-touch-require-permission: false
+
+  # Should spawners be protected from being destroyed without silk touch?
+  # A message will be sent to the player explaining why it cannot be broken
+  # Default: false
+  silk-touch-protect: false
+
+  # Should the same number of spawn eggs as the spawner stack be required for conversion?
+  # Default: false
+  convert-require-same-amount: false
 
   # How many mobs should spawn per stacked spawner?
   # Default: 4
@@ -432,6 +449,33 @@ dynamic-tag-settings:
   # Should block/spawner tags be hidden if they are out of view?
   # Default: true
   block-dynamic-tag-view-range-wall-detection-enabled: true
+
+# Settings that apply to the item given from '/rs stacktool'
+stack-tool-settings:
+
+  # The material of the stacking tool
+  # Default: STICK
+  material: STICK
+
+  # The name to display on the stacking tool
+  # Default: <g:#ed3737:#ffaf3e>Stacking Tool
+  name: <g:#ed3737:#ffaf3e>Stacking Tool
+
+  # The lore to display on the stacking tool
+  lore:
+    - '&bLeft Click:'
+    - '&7- &eSelect two mobs to test if they can stack together.'
+    - '&bShift Left Click:'
+    - '&7- &eView stack details, works on all stack types.'
+    - '&bRight Click:'
+    - '&7- &eToggle if a mob is stackable or not.'
+    - '&bShift Right Click:'
+    - '&7- &eMark an entire entity stack as unstackable.'
+    - '&7- &eThis will cause everything to unstack.'
+    - '&bWhile Held:'
+    - '&7- &eA particle will appear above nearby mobs.'
+    - '&7- &aGreen &emeans the mob can stack.'
+    - '&7- &cRed &emeans the mob can not stack.'
 
 # Miscellaneous other settings for the plugin
 misc-settings:
