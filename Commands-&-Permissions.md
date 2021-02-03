@@ -8,7 +8,7 @@ This page contains all of the commands and permissions for RoseStacker.  Scroll 
 | /**rs**       | Shows the current plugin version and the plugin author. |  |
 | /**rs help**  | Displays a list of the plugin's commands. |  |
 | /**rs reload**| Reloads all of the plugin's files and applies any saved changes made to them. | **rosestacker.reload** |
-| /**rs give** \<block\|spawner\|entity> \<player> \<type> \<amount> | Gives the target player a bundled stack of a specified type. | **rosestacker.give** |
+| /**rs give** \<block\|spawner\|entity> \<player> \<type> \<stackSize> \[amount] | Gives the target player a bundled stack of a specified type. | **rosestacker.give** |
 | /**rs clearall** \<entity\|item\|all> | Clears all of the stack type from the world. | **rosestacker.clearall** |
 | /**rs convert** \<stackPlugin> | Converts data from another stacking plugin into RoseStacker data. | **rosestacker.convert** |
 | /**rs stats** | Displays stats about the plugin. | **rosestacker.stats** |
