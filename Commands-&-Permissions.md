@@ -17,9 +17,9 @@ This page contains all of the commands and permissions for RoseStacker.  Scroll 
 | /**rs translate** \<language> \<spawnerNameOrder> | Changes the set names for stacks in all of the settings files.  Spawner stacks cannot be properly translated due to word orders of languages, so follow the in-game prompt to re-run the command and correctly format the spawner stack names. | **rosestacker.translate** |
 | /**rs stacktool** [player] | Gives yourself or another player the stacking tool. | **rosestacker.stacktool.give** |
 |               | Allows a player to use the stacking tool. | **rosestacker.stacktool** |
-|               | Allows players to pick up spawners of a certain mob with silk touch tools.  This permission is toggleable in the config.yml file. Enable advanced spawner permissions to use entity types.| **rosestacker.silktouch.\<entityType>** |
-|               | Allows players to pick up spawners of a certain mob without needing silk touch tools.  Enable advanced spawner permissions to use entity types.| **rosestacker.nosilk.\<entityType>** |
-|               | Allows players to place spawners of a certain mob. Enable advanced spawner permissions to use entity types.| **rosestacker.spawnerplace.\<entityType>** |
+|               | Allows players to pick up spawners of a certain mob with silk touch tools.  This permission is toggleable in the config.yml file. Enable the spawner-advanced-permissions setting in the config.yml to use this permission.| **rosestacker.silktouch.\<entityType>** |
+|               | Allows players to pick up spawners of a certain mob without needing silk touch tools.  Enable the spawner-advanced-permissions setting in the config.yml to use this permission.| **rosestacker.nosilk.\<entityType>** |
+|               | Allows players to place spawners of a certain mob. Enable the spawner-advanced-permissions setting in the config.yml to use this permission.| **rosestacker.spawnerplace.\<entityType>** |
 |               | Allows players to use spawn eggs on stacked spawners to convert them to a different type. | **rosestacker.spawnerconvert** |
 |               | Gives access to all RoseStacker permissions.  You shouldn't give this to normal players. | **rosestacker.\*** |
 
