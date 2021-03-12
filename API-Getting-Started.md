@@ -52,7 +52,7 @@ public class Example extends JavaPlugin {
 
     @Override
     public void onEnable() {
-        if (Bukkit.isPluginEnabled("RoseStacker")) {
+        if (Bukkit.getPluginManager().isPluginEnabled("RoseStacker")) {
             this.rsAPI = RoseStackerAPI.getInstance();
         }
 
