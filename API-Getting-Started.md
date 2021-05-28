@@ -35,6 +35,7 @@ dependencies {
         <groupId>dev.rosewood</groupId>
         <artifactId>rosestacker</artifactId>
         <version>$VERSION$</version>
+        <scope>provided</scope>
     </dependency>
 </dependencies>
 ```
