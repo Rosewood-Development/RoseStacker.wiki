@@ -21,8 +21,8 @@ This page contains all of the commands and permissions for RoseStacker.  Scroll 
 |               | Allows players to pick up spawners of a certain mob without needing silk touch tools.  Enable the spawner-advanced-permissions setting in the config.yml to use this permission.| **rosestacker.nosilk.\<entityType>** |
 |               | Allows players to place spawners of a certain mob.  Enable the spawner-advanced-permissions setting in the config.yml to use this permission.| **rosestacker.spawnerplace.\<entityType>** |
 |               | Allows players to use spawn eggs on stacked spawners to convert them to a different type. | **rosestacker.spawnerconvert** |
-|               | Gives access to all RoseStacker permissions.  You shouldn't give this to normal players. | **rosestacker.\*** |
 |               | Allows setting a configurable spawner drop chance with silk touch. Replace # with a number between 0 and 100. | **rosestacker.silktouch.chance.#**
+|               | Gives access to all RoseStacker permissions.  You shouldn't give this to normal players. | **rosestacker.\*** |
 
 &nbsp;
 
