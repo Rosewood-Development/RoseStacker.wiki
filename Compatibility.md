@@ -6,7 +6,7 @@ RoseStacker is compatible with Minecraft server versions of 1.13.2 or newer.  Yo
 Note that this is NOT a mod for singleplayer.  This is a plugin for a Minecraft server.
 ## Plugin Compatibility
 RoseStacker is compatible with the following plugins:
-* Holographic Displays or Holograms
+* Holographic Displays, Holograms, CMI (holograms), or TrHologram
   * Allows for hologram usage over block stacks and spawner stacks.
 * ShopGUI+
   * Support for spawners to be purchased in shops.
