@@ -16,7 +16,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'dev.rosewood:rosestacker:$VERSION$'
+    compile 'dev.rosewood:rosestacker:$VERSION$'
 }
 ```
 
