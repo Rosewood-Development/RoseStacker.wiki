@@ -5,7 +5,7 @@ This page contains all of the commands and permissions for RoseStacker.  Scroll 
 
 | Command       | Description   | Permission Node |
 | -             | -             | -               |
-| /**rs**       | Shows the current plugin version and the plugin author. |  |
+| /**rs**       | Shows the current plugin version and the plugin author. The permission for the base command is given by default and can only be revoked. | **rosestacker.basecommand** |
 | /**rs help**  | Displays a list of the plugin's commands. |  |
 | /**rs reload**| Reloads all of the plugin's files and applies any saved changes made to them. | **rosestacker.reload** |
 | /**rs give** \<block\|spawner\|entity> \<player> \<type> \<stackSize> \[amount] | Gives the target player a bundled stack of a specified type. | **rosestacker.give** |
