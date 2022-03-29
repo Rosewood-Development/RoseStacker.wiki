@@ -1,9 +1,3 @@
-***
-
-### Why aren't holograms showing above my block stacks or spawner stacks?
-In order to see the holograms above block/spawner stacks, you need to install either the [Holographic Displays](https://dev.bukkit.org/projects/holographic-displays) (recommended) plugin *or* the [Holograms](https://www.spigotmc.org/resources/holograms.4924/) plugin.
-***
-
 ### How do I convert from another plugin?
 Thanks for considering our plugin!  You can convert your data from another stacking plugin into RoseStacker in a few easy steps.
 1. Make a backup of your world and server files.  This is just to be safe.
