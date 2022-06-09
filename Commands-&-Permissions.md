@@ -21,7 +21,6 @@ This page contains all of the commands and permissions for RoseStacker.  Scroll 
 |               | Allows players to use spawn eggs on stacked spawners to convert them to a different type. | rosestacker.spawnerconvert |
 |               | Allows setting a configurable spawner drop chance with silk touch. Replace # with a number between 0 and 100. | rosestacker.silktouch.chance.# |
 |               | Allows a player to kill an entire stack of mobs in one hit regardless of other settings. | rosestacker.killentirestack |
-|               | Gives access to all RoseStacker permissions.  You shouldn't give this to normal players. | rosestacker.\* |
 
 &nbsp;
 
