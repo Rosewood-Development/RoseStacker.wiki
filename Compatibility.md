@@ -14,8 +14,6 @@ RoseStacker has compatibility added for the following plugins:
   * Allows stacked entities and items to be cleared by ClearLag.
 * PlaceholderAPI
   * Allows placeholders to be used in plugin messages.
-* WildStacker, UltimateStacker, EpicSpawners, and StackMob
-  * Safely convert data from these plugins and replace it into RoseStacker.
 
 ## Other Compatibility
 Our plugins are compatible with languages other than English, because they are completely translatable!  Every message within the plugin is included in a language file and can be edited.
