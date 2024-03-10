@@ -19,7 +19,7 @@ This page contains all of the commands and permissions for RoseStacker.  Scroll 
 |               | Allows players to place spawners of a certain mob.  Enable the silk-touch-advanced-permissions setting in the config.yml to use this permission.| rosestacker.spawnerplace.\<entityType> |
 |               | Allows players to use spawn eggs on stacked spawners to convert them to a different type. | rosestacker.spawnerconvert |
 |               | Allows setting a configurable spawner drop chance with silk touch. Replace # with a number between 0 and 100. | rosestacker.silktouch.chance.# |
-|               | Allows a player to kill an entire stack of mobs in one hit regardless of other settings. | rosestacker.killentirestack |
+|               | Allows a player to kill an entire stack of mobs in one hit regardless of other settings. Requires the config setting `kill-entire-stack-on-death-permission` to be enabled to work. | rosestacker.killentirestack |
 
 &nbsp;
 
