@@ -84,4 +84,3 @@ Here's a sneak peak into what you can do:
 * Fully functional reload command that will actually reload all of your files and changes.
 * Translation command that changes names in the files to a specified language.
 * Fully editable language files that allow for full plugin translation.
-* MySQL support.
