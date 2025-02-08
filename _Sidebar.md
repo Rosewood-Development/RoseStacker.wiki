@@ -3,6 +3,7 @@
 * **[Installation](https://github.com/Rosewood-Development/RoseStacker/wiki#download--installation)**
 * **[Commands & Permissions](https://github.com/Rosewood-Development/RoseStacker/wiki/Commands-&-Permissions)**
   * [How do I use this?](https://github.com/Rosewood-Development/RoseStacker/wiki/Commands-&-Permissions#how-do-i-use-this)
+* **[PlaceholderAPI Support](https://github.com/Rosewood-Development/RoseStacker/wiki/PlaceholderAPI-Support)**
 * **[Features](https://github.com/Rosewood-Development/RoseStacker/wiki/Features)**
 * **[Compatibility](https://github.com/Rosewood-Development/RoseStacker/wiki/Compatibility)**
 * **[Incompatibility](https://github.com/Rosewood-Development/RoseStacker/wiki/Incompatibility)**
